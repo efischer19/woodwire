@@ -19,3 +19,10 @@ config:
 
   # Allow inline HTML — needed for centered logo display in README.md
   MD033: false
+
+ignores:
+  - CLAUDE.md
+  - LICENSE.md
+  - node_modules/**
+  - .venv/**
+  - bot/.venv/**

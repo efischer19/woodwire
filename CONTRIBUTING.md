@@ -10,11 +10,13 @@ This project adheres to the principles documented in [`meta/DEVELOPMENT_PHILOSOP
 
 ## Development Workflow
 
-This project follows an AI-assisted development workflow:
+Planned work and backlog items live in [`issues/todo/`](./issues/README.md) as plain markdown files (prefer these over GitHub Issues for day-to-day planning and agent tasks):
 
-1. An **Issue** is created that clearly defines a bug or a feature.
-2. An **AI assistant** (like GitHub Copilot) is used to generate the code to address the issue, resulting in a **Pull Request**.
-3. The PR is then reviewed, tested, and **merged by a human maintainer**.
+1. An **issue** in `issues/todo/<slug>.md` defines a bug, task, or feature with clear `Done when` criteria.
+2. Work happens on a branch and is submitted via a **Pull Request**, moving the completed issue to `issues/done/<slug>.md` with `git mv`.
+3. The PR is reviewed, tested, and **merged by a human maintainer**.
+
+See [`AGENTS.md`](./AGENTS.md) for coding conventions, test commands, and PR guidelines.
 
 ## How You Can Help
 

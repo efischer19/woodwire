@@ -20,6 +20,6 @@ Size: local
 
 ## Notes
 
-- Suggested priority: `now` (small, high-value reliability fix before turning the local bot back on).
+- Suggested priority: `later` (mainly matters for slow LLM/OpenClaw turns; fast local handlers like [local-markdown-list-backend](local-markdown-list-backend.md) complete well within the 120-second default).
 - Touches `ADR-004` (`meta/adr/ADR-004-sqs_visibility_timeout_before_deletion.md`), which specifies a 120-second default visibility timeout; keep `120` as the default so ADR-004 still holds.
 - Check `bot/main.py` around line 68 and line 238.

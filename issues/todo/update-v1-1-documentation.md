@@ -17,11 +17,12 @@ Before cutting a full v1.1 release, `QUICK_START.md`, `README.md`, `infra/README
 - `QUICK_START.md` and `worker/README.md` clearly document Cloudflare Zero Trust / Access setup and Cloudflare Worker secrets injection.
 - `README.md` under "Encryption & Security" includes a clear comparison table separating the three security boundaries: Cloudflare Zero Trust (Access), Worker passphrase auth (`X-Woodwire-Auth`), and client-side E2EE payloads (`WOODWIRE_E2EE_KEY`).
 - Command blocks stay minimal in `QUICK_START.md` with deep-dive parameter tables in `infra/README.md`, and troubleshooting is split cleanly (component deep dives in `bot/README.md` / `infra/README.md`; end-to-end connection failures in `QUICK_START.md`).
+- `README.md`, `QUICK_START.md`, and `bot/README.md` frame OpenClaw as an optional backend rather than a requirement, documenting zero-dependency local/mock setup first.
 - End-to-end screenshots (PWA -> Worker -> bot -> backend reply) are added once the bot is live (human step).
 - Markdown linting passes cleanly.
 
 ## Notes
 
-- Suggested priority: `next`.
+- Suggested priority: `later` (refresh docs alongside or after [revive-channel-without-openclaw](revive-channel-without-openclaw.md) and [multi-user-access-and-identity](multi-user-access-and-identity.md)).
 - Migrated from GitHub Issue #96 (`Update documentation`). Close #96 when this issue moves to `issues/done/`.
 - All text edits can be done by an agent (`local`); capturing live end-to-end screenshots requires the maintainer once the local bot is running.

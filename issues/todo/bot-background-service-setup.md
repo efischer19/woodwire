@@ -19,5 +19,5 @@ Size: local
 
 ## Notes
 
-- Suggested priority: `next` (needed alongside turning the local bot back on so it survives reboots).
+- Suggested priority: `next` (needed alongside [revive-channel-without-openclaw](revive-channel-without-openclaw.md) so the revived bot survives reboots).
 - `bot/main.py` already installs `SIGINT` and `SIGTERM` handlers (`install_signal_handlers`) for graceful shutdown.

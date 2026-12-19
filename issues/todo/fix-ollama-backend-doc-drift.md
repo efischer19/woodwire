@@ -18,4 +18,4 @@ Size: local
 ## Notes
 
 - Suggested priority: `later`.
-- Recommendation: remove the unused `ollama` doc claims unless there is an active need for Ollama (Woodwire targets OpenClaw / OpenResponses-compatible endpoints; see `bot/ai_backend.py:170-184`). Confirm with the maintainer before deleting vs implementing.
+- Recommendation: remove the unused `ollama` doc claims and frame OpenClaw as an optional backend rather than a requirement (see [revive-channel-without-openclaw](revive-channel-without-openclaw.md) and [local-markdown-list-backend](local-markdown-list-backend.md)). Keep `README.md`, `bot/README.md`, and `QUICK_START.md` aligned with the backends actually implemented in `bot/ai_backend.py`.

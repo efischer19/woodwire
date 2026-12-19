@@ -24,6 +24,6 @@ The bot writes replies as `text/markdown`, and LLM output regularly contains hea
 
 ## Notes
 
-- Suggested priority: `later` (high priority within the PWA polish group once `split-app-js-into-es-modules` lands).
+- Suggested priority: `later` (high priority within the PWA polish group once `split-app-js-into-es-modules` lands; pairs especially well with [local-markdown-list-backend](local-markdown-list-backend.md) for displaying checklists cleanly).
 - Prefer a small DOM-node-building renderer (no HTML strings) if it stays under ~200 lines; otherwise vendor ESM builds of `marked` + `DOMPurify` under `src/scripts/vendor/` with their licenses.
 - Migrated from draft `meta/plans/epic-pwa-polish/01-render-assistant-markdown.md`.
